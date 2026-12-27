@@ -2,7 +2,7 @@
 
 For my full publication list, please go to my [google scholar profile](https://scholar.google.com.hk/citations?user=4sXuGXAAAAAJ&hl=en)
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2024</div><img src='images/sp_cvpr24.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2024</div><img src='images/sp_cvpr24.png' alt="sym" width="20%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 OmniMedVQA: A New Large-Scale Comprehensive Evaluation Benchmark for Medical LVLM<br>
